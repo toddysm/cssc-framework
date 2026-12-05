@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "kind": "ReferrerObserved",
+  "recordedAt": "2026-12-05T15:27:48Z",
+  "source": {
+    "type": "github-actions",
+    "workflow": "mirror / quarantine/node",
+    "runUrl": "https://github.com/toddysm/cssc-framework/actions/runs/47536301193",
+    "runId": "47536301193",
+    "runAttempt": "1"
+  },
+  "occurrence": {
+    "registry": "ghcr.io",
+    "repository": "toddysm/quarantine/node"
+  },
+  "subject": {
+    "digest": "sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb",
+    "tag": "26-alpine"
+  },
+  "referrer": {
+    "digest": "sha256:2ce6092f2e29d4867a66012e2434b33c0d5444fb97c86fea792897acefdedaf1",
+    "artifactType": "application/vnd.in-toto+json"
+  },
+  "observedAt": "2026-12-05T15:27:48Z",
+  "id": "sha256:905eea987cde60929247736bcc9a5fd09177419c772218348c77c89e5a29b938"
+}

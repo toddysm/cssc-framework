@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "kind": "ReferrerObserved",
+  "recordedAt": "2026-12-05T15:27:48Z",
+  "source": {
+    "type": "github-actions",
+    "workflow": "mirror / quarantine/node",
+    "runUrl": "https://github.com/toddysm/cssc-framework/actions/runs/47536301193",
+    "runId": "47536301193",
+    "runAttempt": "1"
+  },
+  "occurrence": {
+    "registry": "ghcr.io",
+    "repository": "toddysm/quarantine/node"
+  },
+  "subject": {
+    "digest": "sha256:6f1cf0d806fd6aca7a9f10de5f02fa0fa9a63d27b42ff073159aae3168e92be3"
+  },
+  "referrer": {
+    "digest": "sha256:663166456afdcc979f437b8b6ccf3491791a848f78eda5a38de69e1517648413",
+    "artifactType": "application/vnd.in-toto+json"
+  },
+  "observedAt": "2026-12-05T15:27:48Z",
+  "id": "sha256:9a777a8c0aacde99cbe2c9e4766ed717b9efde20d82b17a91bd60d4576d9caa9"
+}

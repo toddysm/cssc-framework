@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "kind": "TagObserved",
+  "recordedAt": "2026-12-05T15:27:48Z",
+  "source": {
+    "type": "github-actions",
+    "workflow": "mirror / quarantine/node",
+    "runUrl": "https://github.com/toddysm/cssc-framework/actions/runs/47536301193",
+    "runId": "47536301193",
+    "runAttempt": "1"
+  },
+  "occurrence": {
+    "registry": "ghcr.io",
+    "repository": "toddysm/quarantine/node"
+  },
+  "tag": "26-alpine",
+  "digest": "sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb",
+  "observedAt": "2026-12-05T15:27:48Z",
+  "id": "sha256:a972985d2886dc39c67e48e0c16be81b717243627e473f1f34a98a8082f414ec"
+}
