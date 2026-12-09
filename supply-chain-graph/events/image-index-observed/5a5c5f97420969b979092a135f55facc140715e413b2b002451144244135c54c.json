@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "ImageIndexObserved",
+  "recordedAt": "2026-12-09T19:31:03Z",
+  "source": {
+    "type": "github-actions",
+    "workflow": "mirror / quarantine/python",
+    "runUrl": "https://github.com/toddysm/cssc-framework/actions/runs/48386433481",
+    "runId": "48386433481",
+    "runAttempt": "1"
+  },
+  "occurrence": {
+    "registry": "ghcr.io",
+    "repository": "toddysm/quarantine/python"
+  },
+  "index": {
+    "digest": "sha256:38252129834048ebaf378a26f982717f92dc6328708291e8638eb3d9c5940e58",
+    "tag": "3.14-slim"
+  },
+  "platforms": [
+    {
+      "digest": "sha256:fdf871d39d588d384e803adde1436664fd3edef1edee65e75385d6336ab6f55b",
+      "os": "linux",
+      "architecture": "amd64"
+    },
+    {
+      "digest": "sha256:5eb5179b0417d9a8996210c9451425e79a13dc36db258c85d3f9d1543fec492e",
+      "os": "linux",
+      "architecture": "arm",
+      "variant": "v5"
+    },
+    {
+      "digest": "sha256:a6166c63f26df583cd623728eec72b5a18e040c228ca3a87e4f16404ea1f89af",
+      "os": "linux",
+      "architecture": "arm",
+      "variant": "v7"
+    },
+    {
+      "digest": "sha256:43563e7576dd8e2cf3dc78d604c1cc09b0c3d7e1c0d344ec64ded97e8dd9a338",
+      "os": "linux",
+      "architecture": "arm64",
+      "variant": "v8"
+    },
+    {
+      "digest": "sha256:eefb33583e41a3e0e35388f3b882e721ceaaece2b385ec823ad4a598e4abe348",
+      "os": "linux",
+      "architecture": "386"
+    },
+    {
+      "digest": "sha256:a3f2e205b9cd7b82bed31e4453cb70c5aa08078002fefc5506f7c3d5c176de5c",
+      "os": "linux",
+      "architecture": "ppc64le"
+    },
+    {
+      "digest": "sha256:757d47086e963ff0e3b3b831662d2931974393e165d62658719ec560677ebe9f",
+      "os": "linux",
+      "architecture": "riscv64"
+    },
+    {
+      "digest": "sha256:6f8bd310c2399b05ab67361494a5b83651c51d686ccc6ddaf27d2c7e8f9180fb",
+      "os": "linux",
+      "architecture": "s390x"
+    }
+  ],
+  "observedAt": "2026-12-09T19:31:03Z",
+  "id": "sha256:5a5c5f97420969b979092a135f55facc140715e413b2b002451144244135c54c"
+}

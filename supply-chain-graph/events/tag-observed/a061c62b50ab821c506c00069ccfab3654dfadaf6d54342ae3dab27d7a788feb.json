@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "kind": "TagObserved",
+  "recordedAt": "2026-12-09T19:30:31Z",
+  "source": {
+    "type": "github-actions",
+    "workflow": "mirror / quarantine/python",
+    "runUrl": "https://github.com/toddysm/cssc-framework/actions/runs/48386433481",
+    "runId": "48386433481",
+    "runAttempt": "1"
+  },
+  "occurrence": {
+    "registry": "ghcr.io",
+    "repository": "toddysm/quarantine/python"
+  },
+  "tag": "3.14-slim",
+  "digest": "sha256:38252129834048ebaf378a26f982717f92dc6328708291e8638eb3d9c5940e58",
+  "observedAt": "2026-12-09T19:30:31Z",
+  "id": "sha256:a061c62b50ab821c506c00069ccfab3654dfadaf6d54342ae3dab27d7a788feb"
+}
