@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "kind": "ArtifactMirrored",
+  "recordedAt": "2026-12-09T20:30:31Z",
+  "source": {
+    "type": "github-actions",
+    "workflow": "mirror / quarantine/node",
+    "runUrl": "https://github.com/toddysm/cssc-framework/actions/runs/48398310627",
+    "runId": "48398310627",
+    "runAttempt": "1"
+  },
+  "from": {
+    "registry": "docker.io",
+    "repository": "library/node",
+    "digest": "sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e"
+  },
+  "to": {
+    "registry": "ghcr.io",
+    "repository": "toddysm/quarantine/node",
+    "digest": "sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e"
+  },
+  "tag": "26-alpine",
+  "id": "sha256:457a58fa67d189e14661d22c9390707ffbc8e0a37f5bdecca4c916ed3e8e8936"
+}
