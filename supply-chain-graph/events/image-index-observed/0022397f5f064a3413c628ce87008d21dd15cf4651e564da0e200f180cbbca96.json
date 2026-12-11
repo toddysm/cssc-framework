@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "ImageIndexObserved",
+  "recordedAt": "2026-12-11T22:30:04Z",
+  "source": {
+    "type": "github-actions",
+    "workflow": "mirror / quarantine/python",
+    "runUrl": "https://github.com/toddysm/cssc-framework/actions/runs/48889349546",
+    "runId": "48889349546",
+    "runAttempt": "1"
+  },
+  "occurrence": {
+    "registry": "ghcr.io",
+    "repository": "toddysm/quarantine/python"
+  },
+  "index": {
+    "digest": "sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e",
+    "tag": "3.14-slim"
+  },
+  "platforms": [
+    {
+      "digest": "sha256:fdf871d39d588d384e803adde1436664fd3edef1edee65e75385d6336ab6f55b",
+      "os": "linux",
+      "architecture": "amd64"
+    },
+    {
+      "digest": "sha256:5eb5179b0417d9a8996210c9451425e79a13dc36db258c85d3f9d1543fec492e",
+      "os": "linux",
+      "architecture": "arm",
+      "variant": "v5"
+    },
+    {
+      "digest": "sha256:a6166c63f26df583cd623728eec72b5a18e040c228ca3a87e4f16404ea1f89af",
+      "os": "linux",
+      "architecture": "arm",
+      "variant": "v7"
+    },
+    {
+      "digest": "sha256:43563e7576dd8e2cf3dc78d604c1cc09b0c3d7e1c0d344ec64ded97e8dd9a338",
+      "os": "linux",
+      "architecture": "arm64",
+      "variant": "v8"
+    },
+    {
+      "digest": "sha256:eefb33583e41a3e0e35388f3b882e721ceaaece2b385ec823ad4a598e4abe348",
+      "os": "linux",
+      "architecture": "386"
+    },
+    {
+      "digest": "sha256:a3f2e205b9cd7b82bed31e4453cb70c5aa08078002fefc5506f7c3d5c176de5c",
+      "os": "linux",
+      "architecture": "ppc64le"
+    },
+    {
+      "digest": "sha256:fa6b29f0d6074e73983e5ba9af5ee8c4a416530351c659dc4df12f18b44fb3aa",
+      "os": "linux",
+      "architecture": "riscv64"
+    },
+    {
+      "digest": "sha256:6f8bd310c2399b05ab67361494a5b83651c51d686ccc6ddaf27d2c7e8f9180fb",
+      "os": "linux",
+      "architecture": "s390x"
+    }
+  ],
+  "observedAt": "2026-12-11T22:30:04Z",
+  "id": "sha256:0022397f5f064a3413c628ce87008d21dd15cf4651e564da0e200f180cbbca96"
+}
