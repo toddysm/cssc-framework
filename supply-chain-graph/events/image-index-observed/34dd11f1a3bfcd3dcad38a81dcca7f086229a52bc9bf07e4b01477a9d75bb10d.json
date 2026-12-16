@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "kind": "ImageIndexObserved",
+  "recordedAt": "2026-12-16T16:59:21Z",
+  "source": {
+    "type": "github-actions",
+    "workflow": "mirror / quarantine/node",
+    "runUrl": "https://github.com/toddysm/cssc-framework/actions/runs/49852978053",
+    "runId": "49852978053",
+    "runAttempt": "1"
+  },
+  "occurrence": {
+    "registry": "ghcr.io",
+    "repository": "toddysm/quarantine/node"
+  },
+  "index": {
+    "digest": "sha256:df75aada7d777a1df91caffb68473c444bd6c9704280d878e6d66b4f638a58d3",
+    "tag": "26-alpine"
+  },
+  "platforms": [
+    {
+      "digest": "sha256:25b52ad77df41b7b108d3d08aa9ec25a82293c9a150f16498ed35c5e8eed1f0b",
+      "os": "linux",
+      "architecture": "amd64"
+    },
+    {
+      "digest": "sha256:1cc92197cd98f7a179a4a9ec45d2df96c02c3aa3da2b9bad031d0303ea0059ed",
+      "os": "linux",
+      "architecture": "arm64",
+      "variant": "v8"
+    }
+  ],
+  "observedAt": "2026-12-16T16:59:21Z",
+  "id": "sha256:34dd11f1a3bfcd3dcad38a81dcca7f086229a52bc9bf07e4b01477a9d75bb10d"
+}
