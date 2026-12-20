@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "kind": "ImageIndexObserved",
+  "recordedAt": "2026-12-20T11:16:05Z",
+  "source": {
+    "type": "github-actions",
+    "workflow": "mirror / quarantine/python",
+    "runUrl": "https://github.com/toddysm/cssc-framework/actions/runs/50617933478",
+    "runId": "50617933478",
+    "runAttempt": "1"
+  },
+  "occurrence": {
+    "registry": "ghcr.io",
+    "repository": "toddysm/quarantine/python"
+  },
+  "index": {
+    "digest": "sha256:f184ac0582d6fbb935f7398493e0e2dc0a378afb0ee0ce9fe9cf42529e419f76",
+    "tag": "3.14-slim"
+  },
+  "platforms": [
+    {
+      "digest": "sha256:8548aabd3961a19911cca28aabb3791b9301a018a99af27e5105b49db1b15b12",
+      "os": "linux",
+      "architecture": "amd64"
+    },
+    {
+      "digest": "sha256:2d2026f64de41210dea2673470c1cf12f5596aa7104c4a7a08cde1fbaab3c2b7",
+      "os": "linux",
+      "architecture": "arm",
+      "variant": "v5"
+    },
+    {
+      "digest": "sha256:1f51f6605c129bc67228e44da6bc13b6d1a438fb9e3d6c7c66928d8730849316",
+      "os": "linux",
+      "architecture": "arm",
+      "variant": "v7"
+    },
+    {
+      "digest": "sha256:078a9749779e596fb8de1df43eec3501f730393f537766141fddf557b376d179",
+      "os": "linux",
+      "architecture": "arm64",
+      "variant": "v8"
+    },
+    {
+      "digest": "sha256:7fcbf556c6f7b90df09c8b23829c16808fb47c6ea7805db65c9e3d8415014659",
+      "os": "linux",
+      "architecture": "386"
+    },
+    {
+      "digest": "sha256:a4f65bb19ed2a62e5c671873a84eca8cd9690fbcd75217b4334ed769ae60251f",
+      "os": "linux",
+      "architecture": "ppc64le"
+    },
+    {
+      "digest": "sha256:fa6b29f0d6074e73983e5ba9af5ee8c4a416530351c659dc4df12f18b44fb3aa",
+      "os": "linux",
+      "architecture": "riscv64"
+    },
+    {
+      "digest": "sha256:c879a20b7a7ace012497ffd46c8ddce488b84a11a67dcad0324c958cd1611421",
+      "os": "linux",
+      "architecture": "s390x"
+    }
+  ],
+  "observedAt": "2026-12-20T11:16:05Z",
+  "id": "sha256:f5fd13c952bf88bbc4dc4d87494e81583e103bf0868547f00f79367f4f40c441"
+}
